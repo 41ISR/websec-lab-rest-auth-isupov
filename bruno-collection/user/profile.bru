@@ -1,0 +1,27 @@
+meta {
+  name: profile
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:3000/api/auth/profile
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJ1c2VyIiwiZW1haWwiOiJkc2p2ZWUyM25AbWFpbC5ydSIsInBhc3N3b3JkIjoiJDJiJDEwJGRIS1U4WEI5M2ZlcWpyblBZeC50S09vU0xsSEE1LzQ3Zi9pZlJid25GV3h1QWpxOUMuc3ZPIiwicm9sZSI6InVzZXIiLCJjcmVhdGVkQXQiOiIyMDI1LTEyLTI1IDE0OjI2OjUxIiwiaWF0IjoxNzY2NjcyODM2LCJleHAiOjE3NjY3NTkyMzZ9.cz0uGEylaW76wCjbLjAV9qf7O3rqfIwDgyTpYunLrJw
+}
+
+body:json {
+  {
+    "password": "123123",
+    "username": "evgesvse"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,30 @@
+meta {
+  name: update books
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/books/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 2
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiZHNqdjEyZWUyM25AbWFpbC5ydSIsInBhc3N3b3JkIjoiJDJiJDEwJE9Sa1Nybks2VEZFMkw4Z1lObnFGTWVVOXV0Mkx1aVNHQjJBU0REQUR6d0s5aldiRlFQdnpDIiwicm9sZSI6InVzZXIiLCJjcmVhdGVkQXQiOiIyMDI1LTEyLTI1IDE0OjI4OjM3IiwiaWF0IjoxNzY2NjczODM3LCJleHAiOjE3NjY3NjAyMzd9.WrgJutSjcvCN-FZ7uDw0wKFCVpnTmzMedS7WmORzoZE
+}
+
+body:json {
+    {
+      "author": "Михаил"
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

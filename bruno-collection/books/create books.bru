@@ -1,0 +1,29 @@
+meta {
+  name: create books
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/books
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAsInVzZXJuYW1lIjoidXNlciIsImVtYWlsIjoiMTExMUBtYWlsLnJ1IiwicGFzc3dvcmQiOiIkMmIkMTAkL2VTRi5iUGdhZzJ3SDROY0I5ejVuLlB6c1dremlGM0cwSUM0YThsZ2JPaFhYbFdXTTAzSC4iLCJyb2xlIjoidXNlciIsImNyZWF0ZWRBdCI6IjIwMjUtMTItMjUgMTQ6NTc6NTciLCJpYXQiOjE3NjY2NzQ4MTQsImV4cCI6MTc2Njc2MTIxNH0.l9xmIWFETWCifhd4KpDpcuaYzUVeSrMYMmA-YgFhGCU
+}
+
+body:json {
+    {
+      "title": "БОРАТ",
+      "year": "2222",
+      "genre": "ПРИКОЛ",
+      "author": "ДАНИЯР"
+    }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
