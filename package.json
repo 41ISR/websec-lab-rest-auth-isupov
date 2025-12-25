@@ -1,0 +1,30 @@
+{
+  "name": "websec-lab-rest-auth-isupov",
+  "version": "1.0.0",
+  "description": "- Создать REST API для управления библиотекой книг.\r - Пользователи могут регистрироваться, авторизовываться, просматривать книги, а авторизованные — добавлять отзывы и управлять своими записями.\r - Администратор имеет право управлять всеми книгами и пользователями.\r - Необходимо внутри репозитория создать Bruno коллекцию, которая будет описывать эндпоинты вашего REST API сервера",
+  "homepage": "https://github.com/41ISR/websec-lab-rest-auth-isupov#readme",
+  "bugs": {
+    "url": "https://github.com/41ISR/websec-lab-rest-auth-isupov/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/41ISR/websec-lab-rest-auth-isupov.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.5.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

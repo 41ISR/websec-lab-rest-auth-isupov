@@ -1,0 +1,24 @@
+meta {
+  name: delete books
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:3000/api/books/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 1
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwidXNlcm5hbWUiOiJ1c2VyIiwiZW1haWwiOiJkc2p2ZWUyM25AbWFpbC5ydSIsInBhc3N3b3JkIjoiJDJiJDEwJGRIS1U4WEI5M2ZlcWpyblBZeC50S09vU0xsSEE1LzQ3Zi9pZlJid25GV3h1QWpxOUMuc3ZPIiwicm9sZSI6InVzZXIiLCJjcmVhdGVkQXQiOiIyMDI1LTEyLTI1IDE0OjI2OjUxIiwiaWF0IjoxNzY2NjczNjAyLCJleHAiOjE3NjY3NjAwMDJ9.-xYaeE6wcLnuo8ijlms3cw98Fi17knsCgoULI4CEZAQ
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
